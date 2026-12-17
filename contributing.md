@@ -148,4 +148,4 @@ noticed — both by other players and by the anti-cheat.
 
 ---
 
-*elden-ring-toolkit-pack · Updated 2026-12-16 · Shared under the MIT License*
+*elden-ring-toolkit-pack · Updated 2026-12-17 · Shared under the MIT License*
